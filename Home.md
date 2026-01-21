@@ -1,5 +1,5 @@
 Welcome to the InventoryManagementSys_CSE250 wiki!
-# Project Title
+# Inventory management System
 
 ## Student Details
 - Name: Ankit Kumar  
@@ -18,4 +18,4 @@ This project explains ____________________.
 - [Introduction](Introduction)
 - [Installation](Installation)
 - [Usage](Usage)
-- [Conclusion](Conclusio
+- [Conclusion](Conclusion)
