@@ -4,5 +4,5 @@ Welcome to the InventoryManagementSys_CSE250 wiki!
 ## Lab Session
 1. [Installation](Installation)
 1. [Install & Configure MariaDB on Ubuntu](Install-&-Configure-MariaDB-on-Ubuntu)
-1. [Maven Project Overview](Maven Project Overview)
+1. [Maven Project Overview](Maven-Project-Overview)
 
