@@ -2,7 +2,7 @@
 ## 1. Introduction
 * ES Modules (ECMAScript Modules) are the official standard module system in JavaScript used to organize code into separate reusable files. A module is simply a JavaScript file that contains variables, functions, or classes which can be shared with other files. 
 * ES Modules allow developers to export functionality from one file and import it into another using the `export` and `import` keywords.
-* Before ES Modules, JavaScript applications were written in a single file or used multiple <script> tags, which made large applications difficult to maintain. ES Modules solve this problem by allowing developers to structure applications into smaller components, making code easier to manage, maintain, and reuse. 
+* Before ES Modules, JavaScript applications were written in a single file or used multiple `<script>` tags inlined into HTML, which made large applications difficult to maintain. ES Modules solve this problem by allowing developers to structure applications into smaller components, making code easier to manage, maintain, and reuse. 
 * Modules are widely used in modern web development and are supported in modern browsers and Node.js environments. They are also used in many popular frameworks such as React, Angular, and Vue.js.
 ## 2. History and Background
 JavaScript was created in 1995 by Brendan Eich at Netscape. It was later standardized as ECMAScript by ECMA International in 1997. For many years, JavaScript lacked a built-in module system. All scripts were executed in the global scope, which often caused naming conflicts and made large projects difficult to manage. Before ES Modules were introduced, developers used different module systems:
