@@ -7,5 +7,5 @@ Welcome to the InventoryManagementSys_CSE250 wiki!
 1. [Maven Project Overview](Maven-Project-Overview)
 1. [Adding Database for Inventory Management System](Adding-Database-for-Inventory-Management-System)
 ## Assignment Section
-1. [Assignment01 ESP Modules](Assignment01-ESP-Modules)
+1. [Assignment01 ESP Modules](An-Intro-to-ES-Modules-(Assignment-1)
 
