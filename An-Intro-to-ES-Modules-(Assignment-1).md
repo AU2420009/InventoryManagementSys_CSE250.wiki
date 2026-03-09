@@ -43,9 +43,11 @@ import { add, subtract } from './math.js';
 console.log(add(2, 3)); // Output: 5
 console.log(subtract(5, 2)); // Output: 3
 ```
-In this module, we import the `add` and `subtract` functions from the `math.js` module using the `import` keyword. We can then use these functions in our code as if they were defined locally.
+In this module, we import the `add` and `subtract` functions from the `math.js` module using the `import` keyword. We can then use these functions in our code as if they were defined locally. While this toy example may not make the utility of ES modules immediately apparent, the following factors are 
 * ES modules support a range of import and export syntaxes, including default exports, named exports, and dynamic imports. They also support asynchronous loading, which makes them well-suited for use in large, complex web applications.
+
 ## References
+* [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)
 * [Article on ES Modules](https://medium.com/@padmanabanravikumar/a-deep-dive-into-ecmascript-modules-and-their-role-in-modern-web-development-53f1e971c041)
-* [Geeksforgeeks](https://www.geeksforgeeks.org/javascript/javascript-modules)
-* [w3 School](https://www.w3schools.com/nodejs/nodejs_modules_esm.asp)
+* [GeeksForGeeks](https://www.geeksforgeeks.org/javascript/javascript-modules)
+* [w3schools](https://www.w3schools.com/nodejs/nodejs_modules_esm.asp)
