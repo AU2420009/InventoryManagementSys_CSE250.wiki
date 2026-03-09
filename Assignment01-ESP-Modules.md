@@ -1,0 +1,51 @@
+# ES Modules
+## 1. Introduction
+* ES Modules (ECMAScript Modules) are the official standard module system in JavaScript used to organize code into separate reusable files. A module is simply a JavaScript file that contains variables, functions, or classes which can be shared with other files. 
+* ES Modules allow developers to export functionality from one file and import it into another using the `export and import keywords`. Before ES Modules, JavaScript applications were written in a single file or used multiple <script> tags, which made large applications difficult to maintain. 
+* ES Modules solve this problem by allowing developers to structure applications into smaller components, making code easier to manage, maintain, and reuse. 
+* Modules are widely used in modern web development and are supported in modern browsers and Node.js environments. They are also used in many popular frameworks such as React, Angular, and Vue.js.
+## 2. History and Background
+JavaScript was created in 1995 by Brendan Eich at Netscape. It was later standardized as ECMAScript by ECMA International in 1997. For many years, JavaScript lacked a built-in module system. All scripts were executed in the global scope, which often caused naming conflicts and made large projects difficult to manage. Before ES Modules were introduced, developers used different module systems:
+1. CommonJS (2009)
+* CommonJS was mainly used in Node.js for server-side JavaScript. It allowed developers to import modules using the `require()` function and export them using `module.exports`. Although it worked well in server environments, it was not designed for browsers.
+2. AMD (Asynchronous Module Definition)
+* AMD was developed for browser environments and allowed asynchronous loading of modules. Libraries like `RequireJS` used this system. However, it was complex and lacked a universal standard.
+3. ES Modules (2015)
+* In 2015, ECMAScript 6 (ES6) introduced ES Modules as the official module system in JavaScript. It introduced new keywords such as `import and export`, allowing developers to organise and manage code efficiently. ES Modules are now the modern standard for modular JavaScript development.
+## 3. CommonJS vs ES Modules
+
+| Feature | CommonJS | ES Modules |
+|--------|-----------|------------|
+| File Extension | .js (default) | .mjs (or .js with proper config) |
+| Import Syntax | require() | import |
+| Export Syntax | module.exports / exports | export / export default |
+| Import Timing | Dynamic (runtime) | Static (parsed before execution) |
+| Top-level Await | Not supported | Supported |
+| File URL in Imports | Not required | Required for local files |
+
+## 4. How do ES modules work?
+ES modules use a declarative syntax to define and export functionality. Here’s an example of a simple ES module:
+```
+// math.js
+export function add(a, b) {
+  return a + b;
+}
+
+export function subtract(a, b) {
+  return a - b;
+}
+```
+In this module, we define two functions, `add and subtract`, and export them using the `export` keyword. We can then import these functions into another module using the `import` keyword, like this:
+```
+// app.js
+import { add, subtract } from './math.js';
+
+console.log(add(2, 3)); // Output: 5
+console.log(subtract(5, 2)); // Output: 3
+```
+In this module, we import the `add` and `subtract` functions from the `math.js` module using the `import` keyword. We can then use these functions in our code as if they were defined locally.
+* ES modules support a range of import and export syntaxes, including default exports, named exports, and dynamic imports. They also support asynchronous loading, which makes them well-suited for use in large, complex web applications.
+## References
+* [Article on ES Modules](https://medium.com/@padmanabanravikumar/a-deep-dive-into-ecmascript-modules-and-their-role-in-modern-web-development-53f1e971c041)
+* [Geeksforgeeks](https://www.geeksforgeeks.org/javascript/javascript-modules)
+* [w3 School](https://www.w3schools.com/nodejs/nodejs_modules_esm.asp)
