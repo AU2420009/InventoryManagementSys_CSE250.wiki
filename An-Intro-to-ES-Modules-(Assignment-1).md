@@ -46,6 +46,19 @@ console.log(subtract(5, 2)); // Output: 3
 In this module, we import the `add` and `subtract` functions from the `math.js` module using the `import` keyword. We can then use these functions in our code as if they were defined locally. While this toy example may not make the utility of ES modules immediately apparent, the following factors are 
 * ES modules support a range of import and export syntaxes, including default exports, named exports, and dynamic imports. They also support asynchronous loading, which makes them well-suited for use in large, complex web applications.
 
+## 5. Advantages of ES Modules
+* Better Code Organization: Large applications can be divided into smaller modules, making code easier to manage.
+* Code Reusability: Functions and components can be reused across different files and projects.
+* Improved Maintainability: Modular code is easier to debug, update, and maintain.
+* Avoids Global Scope Variables: Variables inside modules are isolated and do not interfere with other files.
+* Standardized System: ES Modules are the official JavaScript standard, ensuring compatibility across browsers and platforms.
+* Supports Static Analysis: Tools and compilers can analyze module dependencies before execution, improving performance and optimization.
+
+## 6. Disadvantages of ES Modules
+* More HTTP Requests: If many modules are used in browser applications, it may increase HTTP requests.
+* File Path Management: Modules require correct file paths, which can sometimes cause errors.
+* Execution Order: Modules are loaded asynchronously, which may require careful dependency management.
+
 ## References
 * [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)
 * [Article on ES Modules](https://medium.com/@padmanabanravikumar/a-deep-dive-into-ecmascript-modules-and-their-role-in-modern-web-development-53f1e971c041)
