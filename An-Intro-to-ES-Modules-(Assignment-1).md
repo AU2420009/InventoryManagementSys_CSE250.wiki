@@ -25,7 +25,7 @@ JavaScript was created in 1995 by Brendan Eich at Netscape. It was later standar
 
 ## 4. How do ES modules work?
 ES modules use a declarative syntax to define and export functionality. Here’s an example of a simple ES module:
-```
+```javascript
 // math.js
 export function add(a, b) {
   return a + b;
@@ -36,7 +36,7 @@ export function subtract(a, b) {
 }
 ```
 In this module, we define two functions, `add` and `subtract`, and export them using the `export` keyword. We can then import these functions into another module using the `import` keyword, like this:
-```
+```javascript
 // app.js
 import { add, subtract } from './math.js';
 
@@ -48,7 +48,7 @@ In this module, we import the `add` and `subtract` functions from the `math.js` 
 ES modules support a range of import and export syntaxes, including named exports as seen above, default exports (`export default funcFoo;`) and dynamic loading.
 
 **Dynamic loading** allows modules to be loaded in at the time when they are needed, instead of consuming time and resources loading them before usage. Syntactically, this system uses JavaScript's Promises API:
-```
+```javascript
 import("./fooModule.js").then((module) => { // Will resolve to a module object at load time
   // Code that uses module
 });
