@@ -56,7 +56,9 @@ import("./fooModule.js").then((module) => { // Will resolve to a module object a
 
 ES modules can also be loaded **asynchronously** via top-level `await`, which makes them well-suited for use in large, complex web applications. Modules using this functionality are declared like so:
 
-`export default await module;`
+```javascript
+export default await module;
+```
 
 This has the effect of delaying the execution of all code (modules or otherwise) that depends on this module until it is loaded, while allowing other code (most notably, other modules) to be loaded in the meantime. For a large, complex application, this means time is not wasted waiting for a dependency to be loaded.
 
