@@ -61,10 +61,13 @@ In this module, we import the `add` and `subtract` functions from the `math.js` 
 
 ## Conclusion
 * ES Modules are an essential part of modern JavaScript development. They provide a standardized way to organize code into reusable and manageable components. 
-* By using the `import and export` syntax, developers can build large and scalable applications more efficiently. 
+* By using the `import` and `export` syntax, developers can build large and scalable applications more efficiently. 
+* The ability to be loaded and used asynchronously makes ES modules even more powerful.
 * Despite some limitations, ES Modules have become the preferred module system for both browser and server-side JavaScript development.
+* Several pieces of tooling within the JavaScript ecosystem, such as the Vite dev-server and the esbuild bundler, make use of the system of modules to improve efficiency and speed within the development process.
+
 ## References
 * [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)
-* [Article on ES Modules](https://medium.com/@padmanabanravikumar/a-deep-dive-into-ecmascript-modules-and-their-role-in-modern-web-development-53f1e971c041)
+* [Article on ES Modules - Ravikumar Padmanabhan via Medium](https://medium.com/@padmanabanravikumar/a-deep-dive-into-ecmascript-modules-and-their-role-in-modern-web-development-53f1e971c041)
 * [GeeksForGeeks](https://www.geeksforgeeks.org/javascript/javascript-modules)
 * [w3schools](https://www.w3schools.com/nodejs/nodejs_modules_esm.asp)
