@@ -45,20 +45,33 @@ console.log(subtract(5, 2)); // Output: 3
 ```
 In this module, we import the `add` and `subtract` functions from the `math.js` module using the `import` keyword. We can then use these functions in our code as if they were defined locally. While this toy example may not make the utility of ES modules immediately apparent, large and complex applications with several layers and code handling separate concerns benefit from this modularity.
 
-ES modules support a range of import and export syntaxes, including named exports as seen above, default exports (`export default funcFoo;`) and dynamic imports. They also support asynchronous loading via top-level `await`, which makes them well-suited for use in large, complex web applications.
+ES modules support a range of import and export syntaxes, including named exports as seen above, default exports (`export default funcFoo;`) and dynamic loading. **Dynamic loading** allows modules to be loaded in at the time when they are needed, instead of consuming time and resources loading them before usage. Syntactically, this system uses JavaScript's Promises API:
+```
+import("./fooModule.js").then((module) => { // Will resolve to a module object at load time
+  // Code that uses module
+});
+```
+
+ES modules can also be loaded **asynchronously** via top-level `await`, which makes them well-suited for use in large, complex web applications. Modules using this functionality are declared like so:
+
+`export default await module;`
+
+This has the effect of delaying the execution of all code (modules or otherwise) that depends on this module until it is loaded, while allowing other code (most notably, other modules) to be loaded in the meantime. For a large, complex application, this means time is not wasted waiting for a dependency to be loaded.
+
 
 ## 5. Advantages of ES Modules
 * Better Code Organization: Large applications can be divided into smaller modules, making code easier to manage.
 * Code Reusability: Functions and components can be reused across different files and projects.
 * Improved Maintainability: Modular code is easier to debug, update, and maintain.
-* Avoids Global Scope Variables: Variables inside modules are isolated and do not interfere with other files.
+* Avoids Global Scope Variables: Variables inside modules are isolated and do not interfere with other files, thus effectively allowing for multiple namespaces.
 * Standardized System: ES Modules are the official JavaScript standard, ensuring compatibility across browsers and platforms.
 * Supports Static Analysis: Tools and compilers can analyze module dependencies before execution, improving performance and optimization.
 
-## 6. Disadvantages of ES Modules
-* More HTTP Requests: If many modules are used in browser applications, it may increase HTTP requests.
-* File Path Management: Modules require correct file paths, which can sometimes cause errors.
-* Execution Order: Modules are loaded asynchronously, which may require careful dependency management.
+## 6. esbuild and other bundlers
+ES modules are loaded statically, unlike CommonJS modules. This fact allows tree analysis to be done simply, which makes an important optimization performed by esbuild and similar bundling tools possible: **tree-shaking**. With tree-shaking, only code which is actually utilized by the program is loaded. 'Dead' code (code which cannot possibly be run on any execution path) is stripped out. This makes programs that use large, heavy libraries much smaller in size, as only the limited subset of the library actually used is loaded. ES modules thus allow JS bundling tools like esbuild to make much greater optimizations.
+
+## 7. Vite and ES Modules
+The Vite development server makes use of the ES Modules system to enable much faster edit-test cycles. Vite provides an API for Hot Module Replacement (HMR) on top of the native ES Module System, which essentially allows modules in whose sources changes have been made to be reloaded live in memory, rather than having to redeploy the entire application with the changes made. For example, if an application consists of modules A, B, C and D, a small change in A will result in only that module being replaced in memory and consequent changes instantly taking effect on reload. Without HMR, the entire application would have to be deployed again, causing A, B C and D to all be re-loaded from disk into memory. Thus ES Modules enable Vite to deliver a massive speedup within the development cycle.
 
 ## Conclusion
 * ES Modules are an essential part of modern JavaScript development. They provide a standardized way to organize code into reusable and manageable components. 
