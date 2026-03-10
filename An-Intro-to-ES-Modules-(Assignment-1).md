@@ -45,7 +45,9 @@ console.log(subtract(5, 2)); // Output: 3
 ```
 In this module, we import the `add` and `subtract` functions from the `math.js` module using the `import` keyword. We can then use these functions in our code as if they were defined locally. While this toy example may not make the utility of ES modules immediately apparent, large and complex applications with several layers and code handling separate concerns benefit from this modularity.
 
-ES modules support a range of import and export syntaxes, including named exports as seen above, default exports (`export default funcFoo;`) and dynamic loading. **Dynamic loading** allows modules to be loaded in at the time when they are needed, instead of consuming time and resources loading them before usage. Syntactically, this system uses JavaScript's Promises API:
+ES modules support a range of import and export syntaxes, including named exports as seen above, default exports (`export default funcFoo;`) and dynamic loading.
+
+**Dynamic loading** allows modules to be loaded in at the time when they are needed, instead of consuming time and resources loading them before usage. Syntactically, this system uses JavaScript's Promises API:
 ```
 import("./fooModule.js").then((module) => { // Will resolve to a module object at load time
   // Code that uses module
